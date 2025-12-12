@@ -1,0 +1,596 @@
+.Pricing_selectorContainer__iiXNa {
+    display: flex;
+    justify-content: center;
+    margin-bottom: var(--spacing-6);
+    isolation: isolate
+}
+
+.Pricing_selector__Gl4OR {
+    position: relative;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--spacing-0-5);
+    height: 62px;
+    padding: var(--spacing-1);
+    background: var(--Card-BG, linear-gradient(137deg, #111214 4.87%, #0c0d0f 75.88%));
+    border-top: 1px solid var(--Card-Border, hsla(0, 0%, 100%, .06));
+    border-right: 1px solid var(--Card-Border, hsla(0, 0%, 100%, .06));
+    border-left: 1px solid var(--Card-Border, hsla(0, 0%, 100%, .06));
+    border-radius: 31px;
+    box-shadow: inset 0 1px 0 0 hsla(0, 0%, 100%, .1)
+}
+
+.Pricing_discount___AXaN {
+    display: flex;
+    align-items: center;
+    height: 24px;
+    padding: 0 var(--spacing-1);
+    font-family: var(--font-geist-mono);
+    font-size: 12px;
+    font-weight: 500;
+    color: var(--Red-Muted, #2c1617);
+    background: #fff;
+    border-radius: 12px
+}
+
+.Pricing_selectedBackdrop__XrvdF {
+    position: absolute;
+    top: var(--spacing-1);
+    bottom: var(--spacing-1);
+    grid-column: 1/1;
+    width: 100%;
+    background: radial-gradient(51.07% 92.4% at 51% 7.61%, #5a5a5a 0, #1a1a1a 100%);
+    -webkit-backdrop-filter: blur(2px);
+    backdrop-filter: blur(2px);
+    border-radius: 22.5px;
+    transition: transform .2s;
+    transform: translateZ(0)
+}
+
+.Pricing_selectedBackdrop__XrvdF:after {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    content: "";
+    background: linear-gradient(180deg, #fff, hsla(0, 0%, 100%, 0)) border-box;
+    border: 1px solid transparent;
+    border-radius: inherit;
+    opacity: .09;
+    -webkit-mask: linear-gradient(#fff 0 0) padding-box, linear-gradient(#fff 0 0);
+    mask: linear-gradient(#fff 0 0) padding-box, linear-gradient(#fff 0 0);
+    -webkit-mask-composite: xor;
+    mask-composite: xor
+}
+
+.Pricing_selectedBackdrop__XrvdF.Pricing_year__TIyI4 {
+    transform: translate3d(calc(100% + var(--spacing-0-5)), 0, 0)
+}
+
+.Pricing_selectorItem__SMxw7 {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    justify-content: center
+}
+
+.Pricing_selectorItem__SMxw7 label {
+    cursor: pointer
+}
+
+.Pricing_selectorItem__SMxw7.Pricing_checked__ivAw4 label {
+    color: #fff
+}
+
+.Pricing_selectorItem__SMxw7 label {
+    display: flex;
+    gap: var(--spacing-1);
+    align-items: center;
+    padding: 0 var(--spacing-2);
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 160%;
+    color: var(--Text-Muted, var(--grey-300));
+    letter-spacing: .2px;
+    transition: color .2s
+}
+
+.Pricing_selectorItem__SMxw7 label>input[type=radio] {
+    display: none
+}
+
+.Pricing_pricing__SqoBP {
+    display: flex;
+    flex-direction: column;
+    padding: 0 var(--spacing-2);
+    isolation: isolate
+}
+
+@media (min-width:720px) {
+    .Pricing_pricing__SqoBP {
+        display: grid;
+        grid-template-areas: "free free" "pro advanced"
+    }
+}
+
+@media (min-width:1064px) {
+    .Pricing_pricing__SqoBP {
+        grid-template-areas: "free pro advanced";
+        grid-template-columns: .9fr 1fr .9fr;
+        padding: 0
+    }
+}
+
+.Pricing_plan__e_iXj {
+    display: grid;
+    flex-direction: column;
+    grid-template-areas: "heading" "price" "annual_price" "benefits" "footer";
+    gap: var(--spacing-4) var(--spacing-2);
+    padding: var(--spacing-3)
+}
+
+@media (min-width:1064px) {
+    .Pricing_plan__e_iXj {
+        display: flex;
+        align-items: start
+    }
+}
+
+.Pricing_freePlan__VoZIC {
+    grid-area: free;
+    grid-template-areas: "heading price";
+    margin-bottom: var(--spacing-2);
+    background: var(--grey-900);
+    border: 1px solid var(--Card-Border, hsla(0, 0%, 100%, .06));
+    border-radius: var(--rounding-lg);
+    box-shadow: inset 0 1px 0 0 hsla(0, 0%, 100%, .1)
+}
+
+.Pricing_freePlan__VoZIC .Pricing_annualPricePlaceholder__jh_JL,
+.Pricing_freePlan__VoZIC .Pricing_benefits__JMaZ_,
+.Pricing_freePlan__VoZIC .Pricing_planFooter__fhXjE {
+    display: none
+}
+
+.Pricing_freePlan__VoZIC .Pricing_planHead__NqgJE {
+    align-self: center
+}
+
+@media (min-width:1064px) {
+    .Pricing_freePlan__VoZIC .Pricing_planHead__NqgJE {
+        align-self: start
+    }
+}
+
+@media (min-width:720px) {
+    .Pricing_freePlan__VoZIC {
+        grid-template-areas: "heading benefits" "price benefits";
+        gap: var(--spacing-5) calc(2 * var(--spacing-6));
+        margin-bottom: var(--spacing-3)
+    }
+    .Pricing_freePlan__VoZIC .Pricing_planHead__NqgJE {
+        min-width: 194px
+    }
+    .Pricing_freePlan__VoZIC .Pricing_benefits__JMaZ_ {
+        position: relative;
+        display: flex;
+        grid-area: benefits
+    }
+}
+
+@media (min-width:1064px) {
+    .Pricing_freePlan__VoZIC {
+        grid-template-areas: "heading" "price" "annual_price" "benefits" "footer";
+        padding: var(--spacing-4);
+        padding-right: calc(var(--rounding-lg) + var(--spacing-4));
+        margin: var(--spacing-2) calc(-1 * var(--rounding-lg)) var(--spacing-2) 0;
+        border-radius: var(--rounding-lg) 0 0 var(--rounding-lg)
+    }
+    .Pricing_freePlan__VoZIC .Pricing_annualPricePlaceholder__jh_JL {
+        display: flex;
+        grid-area: annual_price;
+        align-items: center;
+        justify-content: center;
+        height: 24px
+    }
+    .Pricing_freePlan__VoZIC .Pricing_annualPricePlaceholder__jh_JL.Pricing_annualPriceHidden__4h12r {
+        visibility: hidden
+    }
+    .Pricing_freePlan__VoZIC .Pricing_annualPricePlaceholder__jh_JL:after {
+        width: 100%;
+        height: 1px;
+        content: "";
+        background: var(--grey-600)
+    }
+    .Pricing_freePlan__VoZIC .Pricing_planFooter__fhXjE {
+        display: flex
+    }
+}
+
+.Pricing_proPlan__SNtDv {
+    z-index: 2;
+    grid-area: pro;
+    background: linear-gradient(137deg, #222326 4.87%, #151619 75.88%);
+    border: 1px solid var(--Card-Border, hsla(0, 0%, 100%, .06));
+    border-radius: var(--rounding-lg);
+    box-shadow: 0 1px 40px 0 rgba(154, 170, 255, .05), 0 0 16px -7px rgba(154, 170, 255, .05), 0 2px 40px 10px rgba(154, 170, 255, .05), inset 0 1px 1px 0 hsla(0, 0%, 100%, .1)
+}
+
+@media (min-width:720px) {
+    .Pricing_proPlan__SNtDv {
+        padding: var(--spacing-5);
+        padding-bottom: 47px
+    }
+}
+
+.Pricing_advancedAiPlan__Vk_O2 {
+    position: relative;
+    top: calc(-1 * var(--rounding-lg));
+    grid-area: advanced;
+    padding-top: calc(var(--rounding-lg) + var(--spacing-3));
+    margin: 0 var(--spacing-1);
+    background: var(--grey-900);
+    border: 1px solid var(--Card-Border, hsla(0, 0%, 100%, .06));
+    border-radius: 0 0 var(--rounding-lg) var(--rounding-lg);
+    box-shadow: inset 0 1px 0 0 hsla(0, 0%, 100%, .1)
+}
+
+@media (min-width:720px) {
+    .Pricing_advancedAiPlan__Vk_O2 {
+        top: 0;
+        padding: var(--spacing-4);
+        padding-left: calc(var(--rounding-lg) + var(--spacing-4));
+        margin: var(--spacing-2) 0 var(--spacing-2) calc(-1 * var(--rounding-lg));
+        border-radius: 0 var(--rounding-lg) var(--rounding-lg) 0
+    }
+}
+
+@media (min-width:1064px) {
+    .Pricing_annualPrice__cxibQ,
+    .Pricing_benefits__JMaZ_,
+    .Pricing_perMonth__gfEr4,
+    .Pricing_planFooter__fhXjE,
+    .Pricing_planHead__NqgJE {
+        align-self: start;
+        width: 100%
+    }
+}
+
+.Pricing_planHead__NqgJE {
+    display: flex;
+    grid-area: heading;
+    align-items: center;
+    justify-content: space-between
+}
+
+.Pricing_planTitle__N73eW {
+    display: flex;
+    flex-direction: column;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+    color: var(--Text-Default, var(--grey-200));
+    letter-spacing: .2px
+}
+
+.Pricing_planTitle__N73eW>strong {
+    color: #fff
+}
+
+.Pricing_perMonth__gfEr4 {
+    display: flex;
+    grid-area: price;
+    gap: var(--spacing-1);
+    align-items: center;
+    font-family: var(--font-geist-mono);
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 160%;
+    color: var(--Text-Muted, var(--grey-300));
+    letter-spacing: .3px
+}
+
+.Pricing_perMonth__gfEr4>div {
+    display: flex;
+    flex-direction: column
+}
+
+.Pricing_perMonth__gfEr4 .Pricing_price__D4WoW {
+    font-family: var(--font-inter);
+    font-size: 64px;
+    font-style: normal;
+    font-weight: 600;
+    font-feature-settings: "ss08" on, "ss02" on, "liga" off;
+    line-height: normal;
+    color: var(--Text-Loud, var(--Base-White, #fff))
+}
+
+.Pricing_annualPrice__cxibQ {
+    display: flex;
+    grid-area: annual_price;
+    gap: var(--spacing-1);
+    align-items: center;
+    height: 24px;
+    font-family: var(--font-geist-mono);
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 160%;
+    color: var(--Text-Muted, var(--grey-300));
+    letter-spacing: .3px
+}
+
+.Pricing_annualPrice__cxibQ.Pricing_annualPriceHidden__4h12r {
+    visibility: hidden
+}
+
+.Pricing_benefits__JMaZ_ {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-1);
+    align-items: flex-start;
+    height: 100%
+}
+
+.Pricing_benefit__SZFdq,
+.Pricing_more__VeJel {
+    display: flex;
+    gap: 6px;
+    align-items: center;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 160%;
+    letter-spacing: .2px
+}
+
+.Pricing_benefit__SZFdq>svg,
+.Pricing_more__VeJel>svg {
+    flex-shrink: 0;
+    align-self: flex-start;
+    margin-top: 3px
+}
+
+.Pricing_benefit__SZFdq>div,
+.Pricing_more__VeJel>div {
+    display: flex;
+    flex-direction: column
+}
+
+.Pricing_benefit__SZFdq>div span,
+.Pricing_more__VeJel>div span {
+    color: var(--Text-Muted, var(--grey-300))
+}
+
+.Pricing_aiModelInfo__ffM__ {
+    display: inline-flex;
+    align-items: center;
+    margin-top: 4px;
+    color: var(--blue-dark);
+    cursor: pointer
+}
+
+.Pricing_aiModelInfo__ffM__>svg {
+    width: 16px
+}
+
+.Pricing_more__VeJel {
+    color: var(--grey-300)
+}
+
+.Pricing_planFooter__fhXjE {
+    display: flex;
+    flex-direction: column;
+    grid-area: footer;
+    gap: var(--spacing-3)
+}
+
+.Pricing_organizationPicker__JROCz {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-2);
+    width: 100%;
+    margin-bottom: var(--spacing-3)
+}
+
+.Pricing_organizationPicker__JROCz .Pricing_organizations__wus4B {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-1)
+}
+
+.Pricing_organizationPicker__JROCz .Pricing_organization__o5KZb {
+    display: flex;
+    gap: var(--spacing-1-5);
+    align-items: center;
+    padding: var(--spacing-1) var(--spacing-2);
+    border-radius: var(--rounding-md)
+}
+
+.Pricing_organizationPicker__JROCz .Pricing_organization__o5KZb input {
+    display: none
+}
+
+.Pricing_organizationPicker__JROCz .Pricing_organization__o5KZb.Pricing_checked__ivAw4 {
+    background: var(--grey-600)
+}
+
+.Pricing_organizationPicker__JROCz .Pricing_organization__o5KZb.Pricing_checked__ivAw4 .Pricing_checkIcon__zee3Z {
+    visibility: visible;
+    opacity: 1
+}
+
+.Pricing_organizationPicker__JROCz .Pricing_organizationName__sYv1A {
+    flex-grow: 1
+}
+
+.Pricing_organizationPicker__JROCz .Pricing_checkIcon__zee3Z {
+    width: 16px;
+    visibility: hidden;
+    opacity: 0
+}
+
+.Pricing_pricingPlaceholder__ZuRIi {
+    position: relative;
+    top: calc(-1 * var(--navbar-height) - 40px);
+    width: 0;
+    height: 0
+}
+
+.Pricing_modelsList__noTWY {
+    display: flex;
+    flex-wrap: wrap;
+    row-gap: 2px;
+    -moz-column-gap: 8px;
+    column-gap: 8px;
+    margin-top: 4px
+}
+
+.Pricing_modelsListGroup__9Ak4t {
+    display: flex;
+    gap: 4px;
+    align-items: flex-start
+}
+
+.Pricing_modelsListGroup__9Ak4t svg {
+    flex-shrink: 0;
+    margin-top: 3px
+}
+
+.Pricing_strikethrough__FUSRn {
+    position: relative
+}
+
+.Pricing_strikethrough__FUSRn:after {
+    position: absolute;
+    inset: 0;
+    top: 8px;
+    width: 35px;
+    height: 2px;
+    content: "";
+    background: #fff;
+    border-bottom: 1px solid #000;
+    transform: rotate(-23deg)
+}
+
+.Pricing_teamPlan__zXWgU {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--spacing-4);
+    margin: 0 var(--spacing-2);
+    margin-top: var(--spacing-5);
+    background: linear-gradient(137deg, #222326 4.87%, #151619 75.88%);
+    border: 1px solid var(--Card-Border, hsla(0, 0%, 100%, .06));
+    border-radius: var(--rounding-lg);
+    box-shadow: 0 1px 40px 0 rgba(154, 170, 255, .05), 0 0 16px -7px rgba(154, 170, 255, .05), 0 2px 40px 10px rgba(154, 170, 255, .05), inset 0 1px 1px 0 hsla(0, 0%, 100%, .1)
+}
+
+@media (min-width:1064px) {
+    .Pricing_teamPlan__zXWgU {
+        grid-template-columns: 1fr 2fr;
+        gap: 0;
+        margin: 0 var(--spacing-1);
+        margin-top: var(--spacing-10)
+    }
+}
+
+.Pricing_teamPlan__zXWgU .Pricing_planHead__NqgJE {
+    grid-area: heading;
+    margin-bottom: var(--spacing-3)
+}
+
+.Pricing_teamPlan__zXWgU .Pricing_benefits__JMaZ_ {
+    grid-area: benefits;
+    height: auto
+}
+
+.Pricing_teamPlanInfo__qVG0F {
+    display: flex;
+    flex-direction: column;
+    padding: var(--spacing-3)
+}
+
+@media (min-width:720px) {
+    .Pricing_teamPlanInfo__qVG0F {
+        display: grid;
+        grid-template-areas: "heading benefits" "more benefits"
+    }
+}
+
+@media (min-width:1064px) {
+    .Pricing_teamPlanInfo__qVG0F {
+        display: flex;
+        padding: var(--spacing-5)
+    }
+}
+
+.Pricing_teamPlans__xLQ4o {
+    display: grid;
+    width: 100%
+}
+
+@media (min-width:720px) {
+    .Pricing_teamPlans__xLQ4o {
+        grid-template-columns: 1fr 1fr
+    }
+}
+
+.Pricing_teamPlanItem__uAoz6 {
+    display: flex;
+    flex-direction: column;
+    padding: var(--spacing-3);
+    border-top: 1px solid var(--Card-Border, hsla(0, 0%, 100%, .06))
+}
+
+@media (min-width:1064px) {
+    .Pricing_teamPlanItem__uAoz6 {
+        padding: var(--spacing-5);
+        border: none
+    }
+}
+
+.Pricing_teamPlanItem__uAoz6:last-child {
+    border-left: 1px solid var(--Card-Border, hsla(0, 0%, 100%, .06))
+}
+
+.Pricing_teamPlanItem__uAoz6 .Pricing_planTitle__N73eW>span,
+.Pricing_teamPlanItem__uAoz6 .Pricing_planTitle__N73eW>strong {
+    font-size: 16px
+}
+
+.Pricing_teamPlanItem__uAoz6 .Pricing_perMonth__gfEr4 {
+    margin-top: auto
+}
+
+.Pricing_teamPlanItem__uAoz6 .Pricing_planFooter__fhXjE {
+    margin-top: 20px
+}
+
+.Pricing_teamPlanItem__uAoz6 .Pricing_price__D4WoW {
+    font-size: 40px
+}
+
+.Pricing_moreAboutTeams__LehW4 {
+    display: flex;
+    grid-area: more;
+    gap: var(--spacing-1);
+    align-items: center;
+    margin-top: var(--spacing-3);
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 160%;
+    letter-spacing: .2px
+}
+
+.Pricing_moreAboutTeams__LehW4:active,
+.Pricing_moreAboutTeams__LehW4:hover {
+    text-decoration: underline
+}
+
+.Pricing_moreAboutTeamsIcon__sAzbQ {
+    flex-shrink: 0;
+    color: #b7d2ff;
+    filter: drop-shadow(0 0 2px #b7d2ff)
+}

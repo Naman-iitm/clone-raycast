@@ -1,0 +1,172 @@
+.Footer_container__6pNfo {
+    position: relative;
+    padding-top: clamp(100px, calc(100vw * .23 + 13.79px), 200px);
+    overflow-x: hidden
+}
+
+.Footer_container__6pNfo:has(.Footer_windowsBgImg__HJ7bw) {
+    padding-top: 320px
+}
+
+.Footer_bgImg__YdzGU {
+    position: absolute;
+    top: -40px;
+    left: 50%;
+    opacity: .5;
+    transform: translateX(-50%) rotate(85deg)
+}
+
+.Footer_windowsBgImg__HJ7bw {
+    position: absolute;
+    top: 30px;
+    left: 50%;
+    width: 100%;
+    max-width: 340px;
+    margin-left: 24px;
+    opacity: .8;
+    transform: translateX(-50%)
+}
+
+@media (min-width:720px) {
+    .Footer_windowsBgImg__HJ7bw {
+        top: 0;
+        max-width: 434px;
+        margin-left: 30px
+    }
+}
+
+.Footer_content__WG3KU {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-10);
+    align-items: center;
+    padding-bottom: 64px;
+    overflow: hidden;
+    background: linear-gradient(180deg, rgba(7, 8, 10, .8) .1%, #07080a 32.45%) padding-box, radial-gradient(49.41% 64.58% at 49.4% 0, hsla(0, 0%, 100%, .03) 0, hsla(0, 0%, 100%, 0) 100%) padding-box;
+    -webkit-backdrop-filter: blur(20px);
+    backdrop-filter: blur(20px);
+    border-top: 1px solid var(--grey-600);
+    box-shadow: 0 -4px 10px 0 rgba(0, 0, 0, .11);
+    transform: translateZ(0)
+}
+
+.Footer_content__WG3KU:after {
+    position: absolute;
+    inset: 1;
+    pointer-events: none;
+    content: "";
+    background: linear-gradient(90deg, transparent 20%, rgba(255, 170, 141, .36) 50%, transparent 80%) border-box;
+    border-top: 1px solid transparent;
+    -webkit-mask: linear-gradient(#fff 0 0) padding-box, linear-gradient(#fff 0 0);
+    mask: linear-gradient(#fff 0 0) padding-box, linear-gradient(#fff 0 0);
+    -webkit-mask-composite: xor;
+    mask-composite: xor
+}
+
+.Footer_links__sNoYT {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(144px, 1fr));
+    gap: var(--spacing-4);
+    width: 100%;
+    max-width: 1064px;
+    padding-top: var(--spacing-10);
+    padding-left: var(--spacing-3)
+}
+
+@media (min-width:720px) {
+    .Footer_links__sNoYT {
+        grid-template-columns: repeat(6, minmax(144px, 1fr))
+    }
+}
+
+.Footer_linkGroup__LhDJx {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-5)
+}
+
+.Footer_linkGroup__LhDJx .Footer_groupHead__eSnSI {
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 160%;
+    color: var(--Text-Loud, var(--Base-White, #fff));
+    letter-spacing: .2px
+}
+
+.Footer_linkGroup__LhDJx .Footer_groupContent__rkIVW {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-2-5)
+}
+
+.Footer_footerLink__N575X {
+    display: inline-flex;
+    gap: var(--spacing-1);
+    align-items: center;
+    align-self: flex-start;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+    color: var(--Text-Default, var(--grey-200));
+    letter-spacing: .2px;
+    transition: color .3s ease
+}
+
+.Footer_footerLink__N575X:hover {
+    color: var(--Base-White, #fff)
+}
+
+.Footer_footerLink__N575X:hover .Footer_externalIcon___XRcS {
+    transform: translate(1px, -1px)
+}
+
+.Footer_externalIcon___XRcS {
+    width: 10px;
+    height: 10px;
+    color: var(--grey-300);
+    transition: transform .3s ease
+}
+
+.Footer_newsletter__wZsad {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-3);
+    width: 100%;
+    max-width: 1064px;
+    padding: var(--spacing-6) var(--spacing-3) var(--spacing-3) var(--spacing-3);
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 160%;
+    color: var(--Text-Default, var(--grey-200));
+    letter-spacing: .2px;
+    border-top: 1px solid var(--grey-600)
+}
+
+@media (min-width:720px) {
+    .Footer_newsletter__wZsad {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between
+    }
+}
+
+.Footer_newsletter__wZsad .Footer_text__UYcCR {
+    max-width: 260px
+}
+
+.Footer_newsletter__wZsad .Footer_formContainer__iSuGc {
+    max-width: 430px
+}
+
+.Footer_newsletter__wZsad h5 {
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 160%;
+    color: var(--Text-Loud, var(--Base-White, #fff));
+    letter-spacing: .2px
+}
